@@ -171,7 +171,8 @@ func _look(at: Vector3) -> void:
     var yaw: float = atan2(-delta.x, -delta.z)
     var pitch: float = atan2(delta.y, Vector2(delta.x, delta.z).length())
     var motion := InputEventMouseMotion.new()
-    motion.relative = Vector2(-angle_difference(actor.rotation.y, yaw), -(pitch - eye.rotation.x)) / actor.look_sensitivity
+    # Simulate screen-pixel motion. The viewport's scaled relative delta is independent.
+    motion.screen_relative = Vector2(-angle_difference(actor.rotation.y, yaw), -(pitch - eye.rotation.x)) / actor.look_sensitivity
     Input.parse_input_event(motion)
     await process_frame
     await process_frame
