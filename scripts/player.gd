@@ -10,8 +10,8 @@ func _unhandled_input(event: InputEvent) -> void:
     if not can_move or Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
         return
     if event is InputEventMouseMotion:
-        rotate_y(-event.relative.x * look_sensitivity)
-        eyes.rotate_x(-event.relative.y * look_sensitivity)
+        rotate_y(-event.screen_relative.x * look_sensitivity)
+        eyes.rotate_x(-event.screen_relative.y * look_sensitivity)
         eyes.rotation.x = clampf(eyes.rotation.x, -1.4, 1.4)
 
 func _physics_process(delta: float) -> void:
