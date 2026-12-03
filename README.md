@@ -1,4 +1,4 @@
-# Game2 · 旧梦乡（工作代号）
+# Hollow · 旧梦乡（工作代号）
 
 Chinese folk horror · millennium nostalgia · dreamcore · cosmic mystery
 
