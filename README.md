@@ -153,16 +153,16 @@ Chinese folk horror · millennium nostalgia · dreamcore · cosmic mystery
 
 ## 运行
 
-1. 下载 [Godot 4.7.2 Standard](https://godotengine.org/download/)，无需 .NET 版。
-2. 使用 Godot 项目管理器打开本仓库的 project.godot。
-3. 点击右上角运行项目（F6/F5，推荐 F5）。
+1. 下载 [Godot 4.7.2 Standard](https://godotengine.org/download/)。原型使用 Godot 内置功能和 GDScript，无需 .NET 或第三方插件。
+2. 使用 Godot 项目管理器打开本仓库的 [project.godot](project.godot)。
+3. 按 F5 运行项目。
 4. 进入小镇并依次调查：镇入口寻人启事、小卖部账本、广播站日志和录音。打开 J 笔记开始推理。
 
 Godot 也支持在命令行运行：
 
     godot --path .
 
-CI 冒烟测试：
+提交前可运行本地导入和场景冒烟检查。完整验证和 Windows 导出由 [Godot CI](.github/workflows/godot.yml) 执行。
 
     godot --headless --editor --path . --import
     godot --headless --path . --script res://tests/smoke.gd
